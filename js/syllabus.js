@@ -8,5 +8,15 @@ const NEET_SYLLABUS = [
   { id: "b7", subject: "biology", cls: 12, name: "Human Reproduction & Reproductive Health" },
   { id: "b8", subject: "biology", cls: 12, name: "Principles of Inheritance & Molecular Basis" },
   { id: "b9", subject: "biology", cls: 12, name: "Biotechnology: Principles & Applications" },
-  { id: "b10", subject: "biology", cls: 12, name: "Organisms, Populations & Ecosystem" }
+  { id: "b10", subject: "biology", cls: 12, name: "Organisms, Populations & Ecosystem" },
+  { id: "p1", subject: "physics", cls: 11, name: "Units, Measurements & Kinematics" },
+  { id: "p2", subject: "physics", cls: 11, name: "Laws of Motion, Work, Energy & Power" },
+  { id: "p3", subject: "physics", cls: 11, name: "Rotational Motion & Gravitation" },
+  { id: "p4", subject: "physics", cls: 11, name: "Thermodynamics & Kinetic Theory" },
+  { id: "p5", subject: "physics", cls: 11, name: "Oscillations & Waves" },
+  { id: "p6", subject: "physics", cls: 12, name: "Electrostatics & Capacitance" },
+  { id: "p7", subject: "physics", cls: 12, name: "Current Electricity & Moving Charges" },
+  { id: "p8", subject: "physics", cls: 12, name: "Ray Optics & Wave Optics" },
+  { id: "p9", subject: "physics", cls: 12, name: "Dual Nature, Atoms & Nuclei" },
+  { id: "p10", subject: "physics", cls: 12, name: "Semiconductor Electronics" }
 ];
