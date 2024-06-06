@@ -18,5 +18,14 @@ const NEET_SYLLABUS = [
   { id: "p7", subject: "physics", cls: 12, name: "Current Electricity & Moving Charges" },
   { id: "p8", subject: "physics", cls: 12, name: "Ray Optics & Wave Optics" },
   { id: "p9", subject: "physics", cls: 12, name: "Dual Nature, Atoms & Nuclei" },
-  { id: "p10", subject: "physics", cls: 12, name: "Semiconductor Electronics" }
+  { id: "p10", subject: "physics", cls: 12, name: "Semiconductor Electronics" },
+  { id: "c1", subject: "chemistry", cls: 11, name: "Some Basic Concepts & Atomic Structure" },
+  { id: "c2", subject: "chemistry", cls: 11, name: "Chemical Bonding & Molecular Structure" },
+  { id: "c3", subject: "chemistry", cls: 11, name: "Thermodynamics & Chemical Equilibrium" },
+  { id: "c4", subject: "chemistry", cls: 11, name: "General Organic Chemistry (GOC) & Hydrocarbons" },
+  { id: "c5", subject: "chemistry", cls: 12, name: "Solutions, Electrochemistry & Kinetics" },
+  { id: "c6", subject: "chemistry", cls: 12, name: "Coordination Compounds & d/f-Block" },
+  { id: "c7", subject: "chemistry", cls: 12, name: "Haloalkanes, Alcohols, Phenols & Ethers" },
+  { id: "c8", subject: "chemistry", cls: 12, name: "Aldehydes, Ketones, Carboxylic Acids & Amines" },
+  { id: "c9", subject: "chemistry", cls: 12, name: "Biomolecules" }
 ];
