@@ -107,3 +107,13 @@ searchInput.addEventListener("input", renderList);
 subjectFilter.addEventListener("change", renderList);
 classFilter.addEventListener("change", renderList);
 statusFilter.addEventListener("change", renderList);
+
+const resetBtn = document.getElementById("resetBtn");
+resetBtn.addEventListener("click", function () {
+  if (confirm("Reset all syllabus progress?")) {
+    progress = {};
+    saveProgress();
+    renderStats();
+    renderList();
+  }
+});
