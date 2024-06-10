@@ -1,5 +1,9 @@
 const syllabusList = document.getElementById("syllabusList");
 const statsGrid = document.getElementById("statsGrid");
+const searchInput = document.getElementById("searchInput");
+const subjectFilter = document.getElementById("subjectFilter");
+const classFilter = document.getElementById("classFilter");
+const statusFilter = document.getElementById("statusFilter");
 
 let progress = JSON.parse(localStorage.getItem("neet_tracker_progress") || "{}");
 
@@ -42,9 +46,17 @@ function renderStats() {
 
 function renderList() {
   syllabusList.innerHTML = "";
+  const query = searchInput.value.trim().toLowerCase();
+  const subVal = subjectFilter.value;
+  const clsVal = classFilter.value;
+  const stVal = statusFilter.value;
+
   NEET_SYLLABUS.forEach(function (topic) {
-    const state = getTopicState(topic.id);
-    const done = isTopicDone(state);
+    if (subVal !== "all" && topic.subject !== subVal) return;
+    if (clsVal !== "all" && String(topic.cls) !== clsVal) return;
+    if (query && !topic.name.toLowerCase().includes(query)) return;
+    if (stVal === "completed" && !done) return;
+    if (stVal === "pending" && done) return;
 
     const row = document.createElement("div");
     row.className = "topic-row" + (done ? " completed" : "");
@@ -87,3 +99,8 @@ function renderList() {
 
 renderStats();
 renderList();
+
+searchInput.addEventListener("input", renderList);
+subjectFilter.addEventListener("change", renderList);
+classFilter.addEventListener("change", renderList);
+statusFilter.addEventListener("change", renderList);
