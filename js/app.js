@@ -95,6 +95,9 @@ function renderList() {
     row.appendChild(checks);
     syllabusList.appendChild(row);
   });
+  if (syllabusList.children.length === 0) {
+    syllabusList.innerHTML = '<p style="color:var(--muted);padding:12px;">No chapters match the selected filters.</p>';
+  }
 }
 
 renderStats();
