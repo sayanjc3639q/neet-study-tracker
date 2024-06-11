@@ -117,3 +117,16 @@ resetBtn.addEventListener("click", function () {
     renderList();
   }
 });
+
+const themeBtn = document.getElementById("themeBtn");
+if (localStorage.getItem("neet_tracker_theme") === "dark") {
+  document.body.classList.add("dark");
+  themeBtn.innerText = "Light Mode";
+}
+
+themeBtn.addEventListener("click", function () {
+  document.body.classList.toggle("dark");
+  const isDark = document.body.classList.contains("dark");
+  themeBtn.innerText = isDark ? "Light Mode" : "Dark Mode";
+  localStorage.setItem("neet_tracker_theme", isDark ? "dark" : "light");
+});
