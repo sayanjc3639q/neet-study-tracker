@@ -188,3 +188,21 @@ body.dark {
   gap: 5px;
   cursor: pointer;
 }
+
+.study-log {
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 12px 16px;
+  margin-bottom: 18px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.log-actions {
+  display: flex;
+  gap: 8px;
+}
