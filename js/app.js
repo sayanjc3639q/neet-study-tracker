@@ -130,3 +130,22 @@ themeBtn.addEventListener("click", function () {
   themeBtn.innerText = isDark ? "Light Mode" : "Dark Mode";
   localStorage.setItem("neet_tracker_theme", isDark ? "dark" : "light");
 });
+
+const hoursTotal = document.getElementById("hoursTotal");
+const addHourBtn = document.getElementById("addHourBtn");
+const resetHoursBtn = document.getElementById("resetHoursBtn");
+
+let studyHours = parseInt(localStorage.getItem("neet_study_hours") || "0", 10);
+hoursTotal.innerText = studyHours;
+
+addHourBtn.addEventListener("click", function () {
+  studyHours++;
+  hoursTotal.innerText = studyHours;
+  localStorage.setItem("neet_study_hours", String(studyHours));
+});
+
+resetHoursBtn.addEventListener("click", function () {
+  studyHours = 0;
+  hoursTotal.innerText = studyHours;
+  localStorage.setItem("neet_study_hours", "0");
+});
